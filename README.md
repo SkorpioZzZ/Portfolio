@@ -60,6 +60,22 @@ Une application de recettes permettant de trouver une idée de repas grâce à u
 - [Voir le site](https://skorpiozzz.github.io/A-table/)
 - [Voir le code](https://github.com/SkorpioZzZ/A-table)
 
+### Outil de transfert de données archéologiques
+
+Un outil réalisé pour une association d'archéologie : à partir d'un relevé de terrain, il génère automatiquement la fiche d'inventaire, les étiquettes à imprimer et un rapport des anomalies à vérifier, à la place d'une saisie manuelle de plusieurs milliers de lignes par an.
+
+**Technologies :** Python, openpyxl, pyproj, ReportLab, Tkinter
+
+- [Voir le code](https://github.com/SkorpioZzZ/outil-transfert-donnes-archeologies)
+
+### Server Performance Stats
+
+Un script qui affiche l'état d'un serveur Linux : utilisation du processeur, de la mémoire et du disque, processus les plus gourmands, temps de fonctionnement et tentatives de connexion suspectes.
+
+**Technologies :** Bash, Linux, awk
+
+- [Voir le code](https://github.com/SkorpioZzZ/server-performance-stats)
+
 ### Homelab
 
 Un serveur personnel basé sur un ancien Dell Latitude E5510 sous Debian GNU/Linux 13, mis en place pour expérimenter l'administration système Linux, l'auto-hébergement de services, la conteneurisation, le réseau et la sécurité.
